@@ -1,0 +1,226 @@
+.page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f9fbff 0%, #edf4ff 100%);
+  padding: 2rem 1rem;
+}
+
+.card {
+  max-width: 940px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #dbe7ff;
+  border-radius: 18px;
+  padding: 1rem;
+  box-shadow: 0 22px 45px rgba(78, 116, 204, 0.12);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #3a64c7;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.header h1 {
+  margin: 0.35rem 0 0;
+  color: #1b335f;
+}
+
+.meta {
+  margin: 0.45rem 0 0;
+  color: #62779d;
+}
+
+.progressRow {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  color: #46649a;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.progressRow p {
+  margin: 0;
+}
+
+.progressTrack {
+  margin-top: 0.45rem;
+  border-radius: 999px;
+  overflow: hidden;
+  height: 8px;
+  background: #e6efff;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #2c6af4, #61a0ff);
+  transition: width 0.25s ease;
+}
+
+.chatWrap {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #e4ecff;
+  border-radius: 12px;
+  padding: 0.85rem;
+  min-height: 340px;
+  max-height: 58vh;
+  overflow: auto;
+  background: #f9fbff;
+}
+
+.message {
+  margin-bottom: 0.75rem;
+  border-radius: 12px;
+  padding: 0.8rem;
+}
+
+.message strong {
+  display: block;
+  font-size: 0.79rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.3rem;
+}
+
+.message p {
+  margin: 0;
+  color: #243b66;
+  line-height: 1.6;
+}
+
+.assistant {
+  margin-right: 2rem;
+  background: #eef5ff;
+  border: 1px solid #d6e4ff;
+}
+
+.assistant strong {
+  color: #3658a0;
+}
+
+.user {
+  margin-left: 2rem;
+  background: #e8fff9;
+  border: 1px solid #c3f3e5;
+}
+
+.user strong {
+  color: #1b7f65;
+}
+
+.inputRow {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.inputRow input {
+  flex: 1;
+  border: 1px solid #c5d7fa;
+  border-radius: 10px;
+  min-height: 44px;
+  padding: 0 0.78rem;
+  background: #fbfdff;
+  color: #17376c;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.inputRow input:focus {
+  border-color: #6a98ff;
+  box-shadow: 0 0 0 3px rgba(106, 152, 255, 0.22);
+}
+
+.primaryButton,
+.ghostButton {
+  border-radius: 10px;
+  min-height: 42px;
+  padding: 0 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.primaryButton {
+  border: none;
+  color: #ffffff;
+  background: linear-gradient(135deg, #2f6cf2, #5f92ff);
+}
+
+.primaryButton:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(63, 109, 228, 0.26);
+  filter: brightness(1.03);
+}
+
+.primaryButton:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.ghostButton {
+  border: 1px solid #bfd3ff;
+  background: #ffffff;
+  color: #224994;
+}
+
+.ghostButton:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(63, 109, 228, 0.18);
+  border-color: #93b3fb;
+}
+
+.footerActions {
+  margin-top: 0.95rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.55rem;
+}
+
+.notice {
+  color: #456397;
+}
+
+.error {
+  color: #c82d3a;
+}
+
+.success {
+  margin-top: 0.7rem;
+  color: #16785f;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .assistant,
+  .user {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .inputRow,
+  .footerActions {
+    flex-direction: column;
+  }
+}
